@@ -32,7 +32,7 @@ public class Input{
         System.out.println("You GAY bro");
 
         boolean isntGay = sc.nextBoolean();
-        System.out.println(" nah you lying");
+        System.out.println(" nah you lyin");
 
 
 
