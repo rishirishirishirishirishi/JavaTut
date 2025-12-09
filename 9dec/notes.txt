@@ -1,0 +1,7 @@
+variables ke sizes
+character size in Java- 2bytes
+float vs double
+ java is static typing?
+
+ nextLineWHEN???
+ 
